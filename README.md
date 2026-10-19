@@ -37,7 +37,7 @@
 🌐 Live: https://sagar-bharti.github.io/Notes-Management-Web-Application/
  
 💻 Other project
-🔹 AI Automation Project that detects emergencies and sends alerts without user interaction Mobile Software.
+🔹 AI Automation Project 
 
 🌐 Dowmnload link: https://expo.dev/accounts/sagarsagar/projects/EmergencyApp/builds/dd82efe5-b4cf-496f-8d26-32adbec8473d
 
